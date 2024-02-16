@@ -5,3 +5,4 @@ The following is a list of helpful linux commands for anyone with root access to
 - `apt autoremove` - remove unused packages
 - `supervisorctl status csss-site` - check whether the website is currently running
 - `supervisorctl restart csss-site`
+- `systemctl restart nginx`
