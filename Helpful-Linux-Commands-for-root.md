@@ -6,3 +6,4 @@ The following is a list of helpful linux commands for anyone with root access to
 - `supervisorctl status csss-site` - check whether the website is currently running
 - `supervisorctl restart csss-site`
 - `systemctl restart nginx`
+- `su - csss-site` - change to the csss-site user 
