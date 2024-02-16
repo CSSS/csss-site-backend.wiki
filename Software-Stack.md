@@ -7,6 +7,9 @@ Backend
   - fastapi - https://fastapi.tiangolo.com/
 - nginx - https://www.nginx.com/
 - supervisor - http://supervisord.org/
+  - TODO: just switch to a systemd service
+- certbot - https://certbot.eff.org/
+  - You can find the certificate at `/etc/letsencrypt/live/api.sfucsss.org/fullchain.pem`
 
 Frontend
 - react
