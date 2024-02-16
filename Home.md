@@ -1,1 +1,1 @@
-Welcome to the csss-site-backend wiki!
+Welcome to the wiki for the csss website's backend!
