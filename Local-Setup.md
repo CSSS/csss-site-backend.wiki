@@ -20,11 +20,17 @@ source .venv/bin/activate
 cd csss-site-backend
 python3.11 -m pip install -r requirements.txt
 
-# 5. run it?
+# 5. run it
+cd src
+gunicorn main:app --worker-class=uvicorn.workers.UvicornWorker
 
+# 6. open a new terminal window & go to localhost:8000
+google-chrome
 ```
 
-Installing python3.11 from source ([reference](https://tecadmin.net/how-to-install-python-3-11-on-debian/)):
+<details>
+  <summary>Installing python3.11 from source (<a href="https://tecadmin.net/how-to-install-python-3-11-on-debian/">reference</a>)</summary>
+
 ```bash
 sudo apt update && sudo apt upgrade
 sudo apt install wget build-essential libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev libffi-dev zlib1g-dev  
@@ -41,5 +47,7 @@ sudo make altinstall
 sudo ln -s ~/Python-3.11.8/python3.11 /usr/bin/python3.11
 ```
 
-installing python3.11 via brew
+</details>
+
+Installing python3.11 via homebrew
 - `brew install python@3.11`
