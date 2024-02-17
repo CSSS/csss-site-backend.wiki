@@ -23,3 +23,23 @@ python3.11 -m pip install -r requirements.txt
 # 5. run it?
 
 ```
+
+Installing python3.11 from source ([reference](https://tecadmin.net/how-to-install-python-3-11-on-debian/)):
+```bash
+sudo apt update && sudo apt upgrade
+sudo apt install wget build-essential libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev libffi-dev zlib1g-dev  
+ 
+cd ~
+wget https://www.python.org/ftp/python/3.11.8/Python-3.11.8.tgz 
+tar xzf Python-3.11.8.tgz
+rm Python-3.11.8.tgz
+
+cd Python-3.11.8
+./configure --enable-optimizations 
+sudo make -j 4
+sudo make altinstall
+sudo ln -s ~/Python-3.11.8/python3.11 /usr/bin/python3.11
+```
+
+installing python3.11 via brew
+- `brew install python@3.11`
