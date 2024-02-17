@@ -9,7 +9,7 @@ cd csss-site-new
 # 1. clone this repo
 git clone https://github.com/CSSS/csss-site-backend.git
 
-# 2. get dependencies (we use python 3.11, but other versions might work...). Nothing wrong with compiling from source if your os version doesn't support python 3.11
+# 2. get dependencies (we use python 3.11, but other versions might work...). 
 sudo apt install python3.11 python3.11-venv -y # the default on debian 12 ()
 
 # 3. create a python virtual environment (or just wing it)
