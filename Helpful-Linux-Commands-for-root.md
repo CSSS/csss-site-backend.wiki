@@ -5,5 +5,6 @@ The following is a list of helpful linux commands for anyone with root access to
 - `apt autoremove` - remove unused packages
 - `supervisorctl status csss-site` - check whether the website is currently running
 - `supervisorctl restart csss-site`
+- `systemctl --type=service --state=running`
 - `systemctl restart nginx`
 - `su - csss-site` - change to the csss-site user 
