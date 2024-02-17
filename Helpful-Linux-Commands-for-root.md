@@ -13,3 +13,10 @@ The following is a list of helpful linux commands for anyone with root access to
 - `systemctl --type=service --state=running`
 - `journalctl` - see logs from any systemd service
 - `systemctl restart nginx`
+
+**deploy to the backend**
+```bash
+ssh root@api.sfucsss.org
+su - csss-site
+./csss-site-backend/deploy.sh
+```
