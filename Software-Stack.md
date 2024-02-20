@@ -5,11 +5,14 @@ Backend
   - gunicorn - https://gunicorn.org/
   - uvicorn - https://www.uvicorn.org/
   - fastapi - https://fastapi.tiangolo.com/
+  - sqlalchemy - 
+  - alembic - https://alembic.sqlalchemy.org/en/latest/tutorial.html
 - nginx - https://www.nginx.com/
-- supervisor - http://supervisord.org/
-  - TODO: just switch to a systemd service
+- systemd - 
 - certbot - https://certbot.eff.org/
   - You can find the certificate at `/etc/letsencrypt/live/api.sfucsss.org/fullchain.pem`
+- postgresql - https://www.postgresql.org/docs/current/tutorial-start.html
 
 Frontend
 - react
+- npm
