@@ -1,3 +1,5 @@
+# Basic Setup
+
 To run the csss-site-backend locally, you'll want to install everything, load a test database, then serve over localhost. You can test things by making requests to localhost & checking that responses are valid. If you're on mac/linux this should work by default, if you're on windows you can do all of this in wsl.
 
 Use the following steps to set things up:
@@ -51,3 +53,6 @@ sudo ln -s ~/Python-3.11.8/python3.11 /usr/bin/python3.11
 
 Installing python3.11 via homebrew
 - `brew install python@3.11`
+
+# Database Setup
+
