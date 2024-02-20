@@ -58,4 +58,7 @@ Installing python3.11 via homebrew
 
 Now, in order to do anything interesting you're going to need to setup a database to interact with. 
 
-## Install Postgres
+**Install Postgres**
+```sh
+# TODO: 
+```
