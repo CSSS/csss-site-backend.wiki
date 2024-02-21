@@ -19,7 +19,7 @@ python3.11 -m venv .venv
 source .venv/bin/activate
 
 # 4. install required python libraries
-# NOTE: see below, you may need to install some dependencies here
+# NOTE: you may need to install some dependencies? Not sure
 cd csss-site-backend
 python3.11 -m pip install -r requirements.txt
 
@@ -54,10 +54,6 @@ sudo ln -s ~/Python-3.11.8/python3.11 /usr/bin/python3.11
 
 Installing python3.11 via homebrew
 - `brew install python@3.11`
-
-Installing m2crypto depends
-- `sudo apt-get install python-m2crypto`
-- see [this](https://stackoverflow.com/questions/44597349/pip-install-m2crypto-error) for mac
 
 # Database Setup
 
