@@ -6,3 +6,7 @@ I'm not sure yet. TODO: this!
 
 See https://superfastpython.com/asynchronous-iterators/ . Effectively, it's just an iterator that awaits each iteration of a loop, so other tasks can be done in the meantime. A good example of this might be a chain of internet requests that need to be made, ex: `fetch a.html` -> `fetch b.css` -> `fetch c.jpg`.
 
+## What is the `Depends(...)` parameter in all the api endpoints?
+
+see https://fastapi.tiangolo.com/tutorial/dependencies/
+
