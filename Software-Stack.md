@@ -3,7 +3,7 @@
 The csss website uses lots of software, separated between the front and backend:
 
 Backend
-- python - https://devguide.python.org/versions/
+- python3
   - gunicorn - https://gunicorn.org/
   - uvicorn - https://www.uvicorn.org/
   - fastapi - https://fastapi.tiangolo.com/
@@ -21,5 +21,5 @@ Frontend
 
 ## Versions
 
-- Python 3.11 - supported until 2027-10
-- Postgres 15 - supported until 2027-11
+- Python 3.11 - supported until 2027-10 - https://devguide.python.org/versions/
+- Postgres 15 - supported until 2027-11 - https://www.postgresql.org/support/versioning/
