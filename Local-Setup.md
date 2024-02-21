@@ -55,8 +55,9 @@ sudo ln -s ~/Python-3.11.8/python3.11 /usr/bin/python3.11
 Installing python3.11 via homebrew
 - `brew install python@3.11`
 
-Installing gcc-11 via homebrew
-- `brew install gcc@11`
+Installing m2crypto depends
+- `sudo apt-get install python-m2crypto`
+- see [this](https://stackoverflow.com/questions/44597349/pip-install-m2crypto-error) for mac
 
 # Database Setup
 
