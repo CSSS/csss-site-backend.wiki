@@ -19,7 +19,7 @@ python3.11 -m venv .venv
 source .venv/bin/activate
 
 # 4. install required python libraries
-# NOTE: swig is required to install some libraries
+# NOTE: see below, you may need to install some dependencies here
 cd csss-site-backend
 python3.11 -m pip install -r requirements.txt
 
