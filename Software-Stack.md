@@ -1,3 +1,5 @@
+## Stack
+
 The csss website uses lots of software, separated between the front and backend:
 
 Backend
@@ -16,3 +18,8 @@ Backend
 Frontend
 - react
 - npm
+
+## Versions
+
+- Python 3.11 - supported until 2027-10
+- Postgres 15 - supported until 2027-11
