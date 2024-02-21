@@ -1,3 +1,8 @@
 ## What are tags in FastAPI?
 
 I'm not sure yet. TODO: this!
+
+## What is an AsyncIterator in python?
+
+See https://superfastpython.com/asynchronous-iterators/ . Effectively, it's just an iterator that awaits each iteration of a loop, so other tasks can be done in the meantime. A good example of this might be a chain of internet requests that need to be made, ex: `fetch a.html` -> `fetch b.css` -> `fetch c.jpg`.
+
