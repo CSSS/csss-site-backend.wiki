@@ -60,6 +60,22 @@ Installing python3.11 via homebrew
 Now, in order to do anything interesting you're going to need to setup a database to interact with. 
 
 **Install Postgres**
+
+If you don't have a local install of postgres, then follow these steps! Otherwise, good luck o7
 ```sh
-# TODO: 
+# get the official apt repository for postgresql
+sudo sh -c 'echo "deb https://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
+wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
+sudo apt-get update
+sudo apt-get install postgresql-15 postgresql-contrib
+
+# for WSL users only (windows)
+# sudo service postgresql status
+# sudo passwd postgres # optional: choose a password
+# sudo service postgresql start
+sudo -i -u postgres
+createdb --no-password main
+createuser --no-password <your-username>
+psql --command='GRANT ALL PRIVILEGES ON DATABASE main TO "<your-username>"'
+psql main --command='GRANT ALL ON SCHEMA public TO "<your-username>"'
 ```
