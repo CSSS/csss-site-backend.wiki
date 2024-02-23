@@ -20,3 +20,10 @@ ssh root@api.sfucsss.org
 su - csss-site
 ./csss-site-backend/deploy.sh
 ```
+
+**postgres**
+- `\du` - list users in the database
+- `\list` - list databases
+- `\c db` - change to a database
+- `\dt` or `\dt+` - see a list of tables
+- `\d table` or `\d+ table` - view details of table
