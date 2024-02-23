@@ -3,4 +3,4 @@ When a user logs into the sfucsss.org website, they start on the page `https://s
 - `https://api.sfucsss.org/login?next=<current-page>?ticket=...` - the backend is given the token
 - `https://sfucsss.org/<current-page>` - the current session.id is stored as a cookie & sent back & forth.
 
-TODO: do we want to replace `api.sfucsss.org/login` with `sfucsss.org/login` ? just so that a user that hits the back button doesn't stumble upon the api site by accident. 
+Sessions are 12 hours in length.
