@@ -73,6 +73,8 @@ sudo apt-get install postgresql-15 postgresql-contrib
 # sudo service postgresql status
 # sudo passwd postgres # optional: choose a password
 # sudo service postgresql start
+
+# setup your account & the database
 sudo -i -u postgres
 createdb --no-password main
 createuser --no-password <your-username>
