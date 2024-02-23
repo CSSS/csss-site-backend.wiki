@@ -25,7 +25,8 @@ python3.11 -m pip install -r requirements.txt
 
 # 5. run it
 cd src
-LOCAL=true gunicorn main:app --worker-class=uvicorn.workers.UvicornWorker
+export LOCAL=true
+gunicorn main:app --worker-class=uvicorn.workers.UvicornWorker
 
 # 6. open a new terminal window & go to localhost:8000
 google-chrome
