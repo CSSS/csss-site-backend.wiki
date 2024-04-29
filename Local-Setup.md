@@ -33,7 +33,7 @@ google-chrome
 ```
 
 <details>
-  <summary>Installing python3.11 from source (<a href="https://tecadmin.net/how-to-install-python-3-11-on-debian/">reference</a>)</summary>
+  <summary>Installing python3.11 from source (<a href="https://tecadmin.net/how-to-install-python-3-11-on-debian/">reference</a>) (may not work on all wsl distributions)</summary>
 
 ```bash
 sudo apt update && sudo apt upgrade
