@@ -1,4 +1,4 @@
-# Basic Setup
+# Initial Setup
 
 To run the csss-site-backend locally, you'll want to install everything, load a test database, then serve over localhost. You can test things by making requests to localhost & checking that responses are valid. If you're on mac/linux this should work by default, if you're on windows you can do all of this in wsl.
 
@@ -81,4 +81,17 @@ createdb --no-password main
 createuser --no-password <your-username>
 psql --command='GRANT ALL PRIVILEGES ON DATABASE main TO "<your-username>"'
 psql main --command='GRANT ALL ON SCHEMA public TO "<your-username>"'
+```
+
+# Second Time Setup
+```bash
+# 1. activate environment
+cd csss-site-new
+source .venv/bin/activate
+cd csss-site-backend
+
+# 2. run it
+cd src
+export LOCAL=true
+gunicorn main:app --worker-class=uvicorn.workers.UvicornWorker
 ```
