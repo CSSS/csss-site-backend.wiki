@@ -53,8 +53,12 @@ sudo ln -s ~/Python-3.11.8/python3.11 /usr/bin/python3.11
 
 </details>
 
-Installing python3.11 via homebrew
-- `brew install python@3.11`
+<details>
+    <summary>Installing python3.11 via homebrew</summary>
+
+`brew install python@3.11`
+
+</details>
 
 # Database Setup
 
