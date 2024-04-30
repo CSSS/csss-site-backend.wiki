@@ -27,3 +27,5 @@ su - csss-site
 - `\c db` - change to a database
 - `\dt` or `\dt+` - see a list of tables
 - `\d table` or `\d+ table` - view details of table
+- SELECT * FROM table_name
+- `\q` to quit
