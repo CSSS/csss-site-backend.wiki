@@ -23,12 +23,14 @@ source .venv/bin/activate
 cd csss-site-backend
 python3.11 -m pip install -r requirements.txt
 
-# 5. run it
+# 5. setup postgresql - there are two options, see below
+
+# 6. run it
 cd src
 export LOCAL=true
 gunicorn main:app --worker-class=uvicorn.workers.UvicornWorker
 
-# 6. open a new terminal window & go to localhost:8000
+# 7. open a new terminal window & go to localhost:8000
 google-chrome
 ```
 
