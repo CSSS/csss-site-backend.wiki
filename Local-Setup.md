@@ -1,4 +1,4 @@
-# Initial Setup
+# First Time Setup
 
 To run the csss-site-backend locally, you'll want to install everything, load a test database, then serve over localhost. You can test things by making requests to localhost & checking that responses are valid. If you're on mac/linux this should work by default, if you're on windows you can do all of this in wsl.
 
