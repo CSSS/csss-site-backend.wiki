@@ -64,11 +64,24 @@ sudo ln -s ~/Python-3.11.8/python3.11 /usr/bin/python3.11
 
 # Database Setup
 
-Now, in order to do anything interesting you're going to need to setup a database to interact with. 
+In order to do anything interesting you're going to need a database to interact with. 
 
-**Install Postgres**
+**Install Postgres - Docker**
 
-If you don't have a local install of postgres, then follow these steps! Otherwise, good luck o7
+If you don't want to mess up your local install, you can install the postgres database in a docker container.
+```sh
+# 1. install docker
+# see https://docs.docker.com/desktop/wsl/ for wsl
+docker ps
+
+# 2. run the latest postgres container with no password (no important information in your local database)
+docker run --name csss-site-postgres -e POSTGRES_HOST_AUTH_METHOD=trust -d postgres:16
+
+```
+
+**Install Postgres - Locally**
+
+If you don't have a local install of postgres, you can do the following:
 ```sh
 # get the official apt repository for postgresql
 sudo sh -c 'echo "deb https://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'
@@ -81,7 +94,7 @@ sudo apt-get install postgresql-15 postgresql-contrib
 # sudo passwd postgres # optional: choose a password
 # sudo service postgresql start
 
-# setup your account & the database
+# setup your account & the "main" database (the db that our server uses for most things)
 sudo -i -u postgres
 createdb --no-password main
 createuser --no-password <your-username>
