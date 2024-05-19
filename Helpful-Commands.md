@@ -29,3 +29,8 @@ su - csss-site
 - `\d table` or `\d+ table` - view details of table
 - SELECT * FROM table_name
 - `\q` to quit
+
+**docker**
+- `docker ps -a` - list all docker containers that are running or stopped
+- `docker start container-name`
+- `docker exec -it container-name bash`
