@@ -31,6 +31,7 @@ export LOCAL=true
 gunicorn main:app --worker-class=uvicorn.workers.UvicornWorker
 
 # 7. open a new terminal window & go to localhost:8000
+# (if this hangs, make sure your xlaunch config is running on windows)
 google-chrome
 ```
 
@@ -72,10 +73,18 @@ If you don't want to mess up your local install, you can install the postgres da
 ```sh
 # 1. install docker
 # see https://docs.docker.com/desktop/wsl/ for wsl
-docker ps
+# for wsl, you may also have to start the docker daemon in a non vs-code terminal (not fully sure why, but it works...)
+sudo service docker start
+# check docker is working
+docker ps -a
 
 # 2. run the latest postgres container with no password (no important information in your local database)
 docker run --name csss-site-postgres -e POSTGRES_HOST_AUTH_METHOD=trust -d postgres:16
+
+# 3. enter the container & setup the db
+docker exec -it csss-site-postgres bash
+psql -U postgres
+# TODO: this....
 
 ```
 
@@ -95,6 +104,7 @@ sudo apt-get install postgresql-15 postgresql-contrib
 # sudo service postgresql start
 
 # setup your account & the "main" database (the db that our server uses for most things)
+psql --version
 sudo -i -u postgres
 createdb --no-password main
 createuser --no-password <your-username>
