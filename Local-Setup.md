@@ -83,9 +83,13 @@ docker run --name csss-site-postgres -e POSTGRES_HOST_AUTH_METHOD=trust -d postg
 
 # 3. enter the container & setup the db
 docker exec -it csss-site-postgres bash
-psql -U postgres
-# TODO: this....
-
+psql --version
+su postgres
+createdb --no-password main
+createuser --no-password <your-username>
+psql --command='GRANT ALL PRIVILEGES ON DATABASE main TO "<your-username>"'
+psql main --command='GRANT ALL ON SCHEMA public TO "<your-username>"'
+exit
 ```
 
 **Install Postgres - Locally**
