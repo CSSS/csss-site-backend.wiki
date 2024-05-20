@@ -25,12 +25,16 @@ python3.11 -m pip install -r requirements.txt
 
 # 5. setup postgresql - there are two options, see below
 
-# 6. run it
+# 6. run database migrations to setup the schema
 cd src
+alembic --version
+alembic upgrade head
+
+# 7. run it
 export LOCAL=true
 gunicorn main:app --worker-class=uvicorn.workers.UvicornWorker
 
-# 7. open a new terminal window & go to localhost:8000
+# 8. open a new terminal window & go to localhost:8000
 # (if this hangs, make sure your xlaunch config is running on windows)
 google-chrome
 ```
@@ -79,7 +83,7 @@ sudo service docker start
 docker ps -a
 
 # 2. run the latest postgres container with no password (no important information in your local database)
-docker run --name csss-site-postgres -e POSTGRES_HOST_AUTH_METHOD=trust -d postgres:16
+docker run --name csss-site-postgres -e POSTGRES_HOST_AUTH_METHOD="trust" -p 5444:5432 -d postgres:16
 
 # 3. enter the container & setup the db
 docker exec -it csss-site-postgres bash
@@ -90,6 +94,8 @@ createuser --no-password <your-username>
 psql --command='GRANT ALL PRIVILEGES ON DATABASE main TO "<your-username>"'
 psql main --command='GRANT ALL ON SCHEMA public TO "<your-username>"'
 exit
+# the following should succeed
+# psql main -h localhost -p 5444 -U geb
 ```
 
 **Install Postgres - Locally**
