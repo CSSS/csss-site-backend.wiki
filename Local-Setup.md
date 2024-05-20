@@ -23,17 +23,19 @@ source .venv/bin/activate
 cd csss-site-backend
 python3.11 -m pip install -r requirements.txt
 
-# 5. setup postgresql - there are two options, see below
+# 5. setup postgresql - there are two options (docker or local install), see below under Database Setup
 
 # 6. run database migrations to setup the schema
 cd src
+# if you're running postgres in docker, export the port number as DB_PORT
+export DB_PORT=5444
+# if you want to switch to local postgres, you can remove the environment variable
+# unset DB_PORT 
 alembic --version
 alembic upgrade head
 
 # 7. run it
 export LOCAL=true
-# if you're using the database in docker, export the port number as DB_PORT
-# export DB_PORT=5444
 gunicorn main:app --worker-class=uvicorn.workers.UvicornWorker
 
 # 8. open a new terminal window & go to localhost:8000
