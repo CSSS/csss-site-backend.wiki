@@ -32,6 +32,8 @@ alembic upgrade head
 
 # 7. run it
 export LOCAL=true
+# if you're using the database in docker, export the port number as DB_PORT
+# export DB_PORT=5444
 gunicorn main:app --worker-class=uvicorn.workers.UvicornWorker
 
 # 8. open a new terminal window & go to localhost:8000
@@ -94,8 +96,6 @@ createuser --no-password <your-username>
 psql --command='GRANT ALL PRIVILEGES ON DATABASE main TO "<your-username>"'
 psql main --command='GRANT ALL ON SCHEMA public TO "<your-username>"'
 exit
-# the following should succeed
-# psql main -h localhost -p 5444 -U geb
 ```
 
 **Install Postgres - Locally**
