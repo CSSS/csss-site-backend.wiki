@@ -6,6 +6,7 @@ Feel free to ask anyone in the W3 committee for help though!
 
 ```sh
 source .venv/bin/activate
+cd src
 alembic revision -m "description"
 # TODO: edit the new revision file in versions/
 alembic upgrade head
