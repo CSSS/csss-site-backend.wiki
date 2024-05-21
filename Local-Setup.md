@@ -34,6 +34,7 @@ export DB_PORT=5444
 # if you want to switch to local postgres, you can remove the environment variable
 # unset DB_PORT 
 alembic --version
+# this updates the database schema to the most recent one. Do this every time you git pull new changes
 alembic upgrade head
 
 # 7. run it
