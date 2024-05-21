@@ -35,3 +35,7 @@ su - csss-site
 - `docker ps -a` - list all docker containers that are running or stopped
 - `docker start container-name`
 - `docker exec -it container-name bash`
+
+**alembic**
+- `alembic upgrade head` perform all outstanding migrations
+- `alembic downgrade -1` remove last revision
