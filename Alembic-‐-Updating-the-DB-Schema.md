@@ -11,3 +11,14 @@ alembic revision -m "description"
 # TODO: edit the new revision file in versions/
 alembic upgrade head
 ```
+
+## Creating a database revision using `--autogenerate`
+
+```sh
+source .venv/bin/activate
+cd src
+# TODO: ensure you've set your env vars so you're connected to the correct database
+alembic revision --autogenerate -m "description"
+# TODO: confirm / edit changes
+alembic upgrade head
+```
