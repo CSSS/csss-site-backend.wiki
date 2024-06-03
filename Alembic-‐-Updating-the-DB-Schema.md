@@ -19,6 +19,7 @@ source .venv/bin/activate
 cd src
 # ensure you're connected to the correct database by using the following
 python database.py
+# TODO: ensure your models are loaded in src/alembic/env.py (import <path>.models)
 alembic revision --autogenerate -m "description"
 # TODO: confirm / edit changes
 alembic upgrade head
