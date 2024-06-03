@@ -17,7 +17,8 @@ alembic upgrade head
 ```sh
 source .venv/bin/activate
 cd src
-# TODO: ensure you've set your env vars so you're connected to the correct database
+# ensure you're connected to the correct database by using the following
+python database.py
 alembic revision --autogenerate -m "description"
 # TODO: confirm / edit changes
 alembic upgrade head
