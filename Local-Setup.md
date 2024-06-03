@@ -137,5 +137,7 @@ cd csss-site-backend
 # 2. run it
 cd src
 export LOCAL=true
+export DB_PORT=5444
+docker start csss-site-postgres
 gunicorn main:app --worker-class=uvicorn.workers.UvicornWorker
 ```
