@@ -22,8 +22,8 @@ source .venv/bin/activate
 # NOTE: you may need to install some dependencies? Not sure
 cd csss-site-backend
 python3.11 -m pip install -r requirements.txt
-# setup the ruff pre-commit hook which will format & lint your code automagically!
-python3.11 -m pre-commit install
+# setup the ruff pre-commit hook which will format & lint your code automagically! (or not, it's annoying...)
+# python3.11 -m pre-commit install
 
 # 5. setup postgresql - there are two options (docker or local install), see below under Database Setup
 
