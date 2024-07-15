@@ -4,6 +4,10 @@
 - prefer to use list comprehensions instead of map, filter, reduce
 - prefer += instead of `list.append(...)`
 
+# Linting 
+
+Use the provided ruff lint config
+
 # Naming Conventions
 
 ## `task_`
