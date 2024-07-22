@@ -96,10 +96,15 @@ docker run --name csss-site-postgres -e POSTGRES_HOST_AUTH_METHOD="trust" -p 544
 docker exec -it csss-site-postgres bash
 psql --version
 su postgres
-createdb --no-password main
 createuser --no-password <your-username>
+createdb --no-password main
 psql --command='GRANT ALL PRIVILEGES ON DATABASE main TO "<your-username>"'
 psql main --command='GRANT ALL ON SCHEMA public TO "<your-username>"'
+
+# 4. create a test db
+createdb --no-password test
+psql --command='GRANT ALL PRIVILEGES ON DATABASE test TO "<your-username>"'
+psql test --command='GRANT ALL ON SCHEMA public TO "<your-username>"'
 exit
 ```
 
@@ -121,10 +126,15 @@ sudo apt-get install postgresql-15 postgresql-contrib
 # setup your account & the "main" database (the db that our server uses for most things)
 psql --version
 sudo -i -u postgres
-createdb --no-password main
 createuser --no-password <your-username>
+createdb --no-password main
 psql --command='GRANT ALL PRIVILEGES ON DATABASE main TO "<your-username>"'
 psql main --command='GRANT ALL ON SCHEMA public TO "<your-username>"'
+
+# add test db (for unit tests)
+createdb --no-password test
+psql --command='GRANT ALL PRIVILEGES ON DATABASE test TO "<your-username>"'
+psql test --command='GRANT ALL ON SCHEMA public TO "<your-username>"'
 ```
 
 # Second Time Setup
