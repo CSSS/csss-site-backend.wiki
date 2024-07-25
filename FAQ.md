@@ -13,3 +13,9 @@ see https://fastapi.tiangolo.com/tutorial/dependencies/
 ### Why is `response: Response` in the parameters? Shouldn't it be returned in the object or something?
 
 fastapi is silly sometimes, this is just how it is I guess...
+
+### Help python async/await is killing me
+
+https://docs.python.org/3/library/asyncio-task.html#awaitables
+
+Good luck my friend
