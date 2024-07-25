@@ -149,5 +149,6 @@ cd src
 export LOCAL=true
 export DB_PORT=5444
 docker start csss-site-postgres
+# python load_test_db.py
 gunicorn main:app --worker-class=uvicorn.workers.UvicornWorker
 ```
