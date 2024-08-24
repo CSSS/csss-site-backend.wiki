@@ -19,3 +19,7 @@ fastapi is silly sometimes, this is just how it is I guess...
 https://docs.python.org/3/library/asyncio-task.html#awaitables
 
 Good luck my friend
+
+### Why is there a main database & a test database?
+
+The test database is for use without worrying about alembic migrations, while the main database is for testing that alembic migrations worked properly.
