@@ -22,4 +22,6 @@ Good luck my friend
 
 ### 6. Why is there a main database & a test database?
 
-The test database is for use without worrying about alembic migrations, while the main database is for testing that alembic migrations worked properly.
+The test database is for use without worrying about alembic migrations, while the main database is for testing that alembic migrations worked properly. 
+
+To activate the main database, `export LOCAL=false`, otherwise if you want to enable the test database `export LOCAL=true`.
