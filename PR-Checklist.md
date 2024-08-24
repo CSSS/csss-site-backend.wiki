@@ -13,6 +13,10 @@
 
 4. If you updated a class, did you update any properties that may depend on that change?
 
-5. Did you request a review from a maintainer?
+5. If you modified a database table, did you create alembic migrations & test using the main database?
+
+    a. Did you [merge any alembic conflicts](https://stackoverflow.com/questions/22342643/alembic-revision-multiple-heads-due-branching-error)?
+
+7. Did you request a review from a maintainer?
 
 
