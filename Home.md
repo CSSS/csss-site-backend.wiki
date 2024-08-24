@@ -4,4 +4,4 @@ All documentation for setup & maintenance will go here :)
 
 ## For New Developers
 
-See the sidebar on the left, and go through in numbered order (or not?)
+See the sidebar on the left, and go through in numbered order (or not)
