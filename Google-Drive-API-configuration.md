@@ -1,16 +1,12 @@
-# Setup
+The google drive API is a bit overcomplicated for simple use cases, and doesn't provide a simple authentication scheme using an API key. Instead, we have to use oauth (with a client library which touches the filesystem!?) or a service account.
+
+# Steps
 
 ## 1. Go to console.cloud.google.com
 
 ## 2. Create a new project named csss-site-backend
 
-## 3. Configure consent screen
-- internal user type
-- app name & emails (CSSS Site Backend, etc...)
-- all scopes (this is only being used by the webserver to access workspace data)
+## 3. Create a service account
 
-## 4. Create OAuth Client ID
-- desktop app (this feels unintuitive but ig we have to...)
-- csss-site-backend-client
-- 
+## 4. Download the service key and put it under /csss-site-backend
 
