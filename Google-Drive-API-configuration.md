@@ -13,5 +13,6 @@ The google drive API is a bit overcomplicated for simple use cases, and doesn't 
 ## 5. Enable Domain-Wide Delegation @ admin.google.com
 - follow https://developers.google.com/identity/protocols/oauth2/service-account?authuser=3#delegatingauthority:~:text=To%20delegate%20domain%2Dwide%20authority
 - give access to the `https://www.googleapis.com/auth/drive` scope
+- TODO: undo this
 
 ## 6. 
