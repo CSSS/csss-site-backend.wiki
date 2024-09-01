@@ -8,3 +8,8 @@
 ## 2. ... ?
 
 ## 3. Get your token & export DISCORD_TOKEN="<insert-token-here>"
+
+# Q/A
+
+## Why am I getting `{'message': 'Missing Access', 'code': 50001}`?
+- idk
