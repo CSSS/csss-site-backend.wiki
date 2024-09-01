@@ -1,5 +1,6 @@
 # Resources
-- https://discord.com/developers/applications/1278830535031918775/bot
+- https://discord.com/developers/applications
+- scopes https://discord.com/developers/docs/topics/oauth2
 
 # Steps
 
