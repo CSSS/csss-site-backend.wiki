@@ -11,5 +11,5 @@
 
 # Q/A
 
-## Why am I getting `{'message': 'Missing Access', 'code': 50001}`?
-- idk
+## 1. Why am I getting `{'message': 'Missing Access', 'code': 50001}`?
+- Your intents are probably wrong / you're doing something without access
