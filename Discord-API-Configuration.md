@@ -8,6 +8,8 @@
 
 ## 2. ... ?
 
+## 2.5 enable "Server Members Intent" and "Message Content Intent" under the Bot tab.
+
 ## 3. Get your token & export DISCORD_TOKEN="<insert-token-here>"
 
 # Q/A
