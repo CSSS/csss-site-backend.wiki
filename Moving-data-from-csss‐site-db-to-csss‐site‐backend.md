@@ -14,7 +14,7 @@ The main database running csss-site is called `postgres` and owned by the postgr
 ```sh
 export DB_PASSWORD="my very fancy password";
 # the test db if you've configured docker this way
-export DB_TARGET="postgresql+asyncpg://localhost:5432/test";
+export DB_TARGET="postgresql+asyncpg://localhost:5444/test";
 python migrate_from_about_officers.py
 unset DB_PASSWORD;
 unset DB_TARGET;
