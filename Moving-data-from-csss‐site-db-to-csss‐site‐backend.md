@@ -1,8 +1,18 @@
-Since we're moving data between different schemas, I believe the easiest way to do this is store table data as a csv file, then parse it & load it into the new database using a python script.
+# Migrating data from old csss-site's database
+That's the database for https://github.com/CSSS/csss-site
 
-We start by using the following sql command to move details from a specific table to a csv file
-```sql
-COPY (SELECT * from public.about_officer) TO '/tmp/about_officers.csv' WITH CSV DELIMITER ',' HEADER;
+## (1) find the postgres password
+
+This will be important for running pg_dump remotely. For example, you can access the postgres database remotely by doing `psql -U postgres -p 5432 -h sfucsss.org`.
+
+### (optional) you may wish to make a backup
+
+The main database running csss-site is called `postgres` and owned by the postgres user. We can use the command `pg_dump -U postgres -h sfucsss.org -p 5432 -d postgres -f csss_site_db_bak.sql` to create a dump.
+
+## (2) run the migration script
+
+```py
+export DB_PASSWORD="my very fancy password";
+python migrate_from_about_officers.py
+unset DB_PASSWORD;
 ```
-
-Next, ...
