@@ -10,29 +10,29 @@ TODO: add more information about this when the election subsystem is completed. 
 
 # (2) Create an election in https://www1.simplyvoting.com/manage/
 
-## (a) get access
+## (2a) get access
 
 SFU IT was not clear, but you should be able to request a member of the executive of the CSSS login to simply voting at https://www1.simplyvoting.com/manage/ via the `csss` service account & create an elector account for you. If not, you may have to configure the election with them.
 
-## (b) create the election
+## (2b) create the election
 
 You press the "create new election" button.
 
-## (c) add electors
+## (2c) add electors
 
 In order to allow only members of the CSSS to vote in this election, you must import a list of valid electors. This can be done by asking a member of the executive of the CSSS to login to SFU Groups and get a list of members in the following groups & their computing id: CMPTMAJ, CMPTHON, CMPTMIN, Students in CMPT classes in the current semester, and honorary members of the CSSS (only members who are currently students are allowed to vote). Next, you'll need to write a small python script to convert this info into a csv file which can be uploaded by simply voting as per [their documentation](https://help.simplyvoting.com/docs/en/managing-electors).
 
 TODO: add detailed instructions on how to do this & add the script to the csss website so that it's easy to do.
 
-## (d) add questions
+## (2d) add questions
 
 The details are mostly self-explanatory here, EXCEPT, you add options by clicking on the "options" link from the center of the row detailing question info. You can't add an option by editing a question.
 
-## (e) simply voting - email blast
+## (2e) simply voting - email blast
 
 Email blasts seem like a convenient way to get electors to vote~! Seems pretty self explanatory, just make sure you get all your dates right.
 
-## (f) finalize election
+## (2f) finalize election
 
 You'll have to make sure you proof view your election & double check everything looks good! Once you've done this, you can click to finalize the election, which will ensure it starts at the date you last selected.
 
