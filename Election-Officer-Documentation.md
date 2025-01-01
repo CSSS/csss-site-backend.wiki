@@ -12,7 +12,7 @@ TODO: add more information about this when the election subsystem is completed. 
 
 ## (a) get access
 
-SFU IT was not clear, but you should be able to request a member of the executive of the CSSS login to simply voting at https://www1.simplyvoting.com/manage/ via the `csss` service account & create an elector account for you.
+SFU IT was not clear, but you should be able to request a member of the executive of the CSSS login to simply voting at https://www1.simplyvoting.com/manage/ via the `csss` service account & create an elector account for you. If not, you may have to configure the election with them.
 
 ## (b) create the election
 
