@@ -16,6 +16,8 @@ SFU IT was not clear, but you should be able to request a member of the executiv
 
 ## (b) create the election
 
+You press the "create new election" button.
+
 ## (c) add electors
 
 In order to allow only members of the CSSS to vote in this election, you must import a list of valid electors. This can be done by asking a member of the executive of the CSSS to login to SFU Groups and get a list of members in the following groups & their computing id: CMPTMAJ, CMPTHON, CMPTMIN, Students in CMPT classes in the current semester, and honorary members of the CSSS (only members who are currently students are allowed to vote). Next, you'll need to write a small python script to convert this info into a csv file which can be uploaded by simply voting as per [their documentation](https://help.simplyvoting.com/docs/en/managing-electors).
@@ -32,9 +34,12 @@ Email blasts seem like a convenient way to get electors to vote~! Seems pretty s
 
 ## (f) finalize election
 
-
+You'll have to make sure you proof view your election & double check everything looks good! Once you've done this, you can click to finalize the election, which will ensure it starts at the date you last selected.
 
 # (3) Advertise the election
 
+Be creative! Make it interesting to people in computing science! Make it... controversial? Maybe not too controversial please.
+
 # (4) Announce election results
 
+You'll probably want to announce the results at BGN first, then online second. It's fun to announce results in person!
