@@ -24,6 +24,8 @@ In order to allow only members of the CSSS to vote in this election, you must im
 
 TODO: add detailed instructions on how to do this & add the script to the csss website so that it's easy to do.
 
+**In addition**, the Elector ID must be the student's computing id, otherwise they will not be allowed to vote. "abc12" for example. Using the elector's email address ("abc12@sfu.ca") will not work.
+
 ## (2d) add questions
 
 The details are mostly self-explanatory here, EXCEPT, you add options by clicking on the "options" link from the center of the row detailing question info. You can't add an option by editing a question.
