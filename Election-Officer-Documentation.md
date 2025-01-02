@@ -34,6 +34,8 @@ The details are mostly self-explanatory here, EXCEPT, you add options by clickin
 
 Email blasts seem like a convenient way to get electors to vote~! Seems pretty self explanatory, just make sure you get all your dates right.
 
+I would probably recommend sending emails directly through official sfu maillists (or sfu groups), as simplyvoting doesn't have an sfu domain and may seem like a scam.
+
 ## (2f) finalize election
 
 You'll have to make sure you proof view your election & double check everything looks good! Once you've done this, you can click to finalize the election, which will ensure it starts at the date you last selected.
