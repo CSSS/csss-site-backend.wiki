@@ -9,7 +9,7 @@ Regular maillists:
 - csss-former-exec - messages all past csss executives. That is executives from the past of ALL TIME. I would like for this to include gmails & not be publicly accessible
 - csss-elections - messages all active elections officers
 - csss-first-years - messages all first year students; important for inviting new students to frosh
-- csss-policy - for the csss policy committee
+- csss-policy - for the csss policy committee (i assume)
 - csss-volunteers - for any csss volunteers who are not execs (events committee perhaps?)
 
 Event maillists:
