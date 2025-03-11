@@ -17,10 +17,13 @@ You'll have to ask an executive of the csss to request an elector account for yo
 The executive should do the following at least 2 weeks before the election's voting period:
 - Log in to the `csss@sfu.ca` service account
 - Send the following email to helpdesk@cs.sfu.ca, which directs it to FAS IT 
-    ```
-    Hi, this is <Name>, an Executive of the CSSS.
-    I'd like to create a simplyvoting account for <Officer's Name> with computing id <Officer's Computing ID>, to be the election officer for our society's next general election.
-    ```
+```
+Hi FAS IT,
+
+This is <Name> an Executive of the CSSS.
+
+I'd like to request the creation of a user account for Simplyvoting, as an Elections Officer for our society's next general election. The user should be for <Election Officer's Name> (<Election Officer's Computing ID>@sfu.ca). Please add these accounts to the "Computing Science Student Society" user group.
+```
 
 Afterwards, you can log in to simply voting at https://www1.simplyvoting.com/manage/.
 
