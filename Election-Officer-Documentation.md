@@ -26,7 +26,24 @@ In order to allow only members of the CSSS to vote in this election, you must im
 
 TODO: add detailed instructions on how to do this & add the script to the csss website so that it's easy to do.
 
-**In addition**, the Elector ID must be the student's computing id, otherwise they will not be allowed to vote. "abc12" for example. Using the elector's email address ("abc12@sfu.ca") will not work.
+Once you have the `.csv` file with all the elector information, Press the "Import Electors" button. This will bring you to a page with two columns: `Computing_ID` and `SFU_Email`. For the dropdown under `Computing_ID`, select "Elector ID". For the dropdown under `SFU_Email`, select "Email Address". Press Import, then wait 1-3 minutes.
+
+Please note that, the "Elector ID" **must** be the student's computing id ("abc12" for example), otherwise they will not be allowed to vote. Using the elector's email address ("abc12@sfu.ca") will not work.
+
+### python script for converting from list of emails into the required CSV
+```py
+header_row = "Computing_ID,SFU_Email"
+members = """
+abc@sfu.ca
+bac@sfu.ca
+cba@sfu.ca
+...
+"""
+formatted_list = "\n".join([
+    f"{email.split('@')[0]},{email}" for email in members.split()
+])
+print(header_row + "\n" + formatted_list)
+```
 
 ## (2d) add questions
 
