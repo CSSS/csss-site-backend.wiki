@@ -66,6 +66,10 @@ Email blasts seem like a convenient way to get electors to vote~! Seems pretty s
 
 I would probably recommend sending emails directly through official sfu maillists (or sfu groups), as simplyvoting doesn't have an sfu domain and may seem like a scam.
 
+### sending emails
+
+Ask a member of the executive to add you to the `csss-elections@sfu.ca` maillist (or SFU Group in the future), which will allow you to send emails to `csss-announce@sfu.ca` which will send to all members of the csss, including honorary ones.
+
 ## (2f) finalize election
 
 You'll have to make sure you proof view your election & double check everything looks good! Once you've done this, you can click to finalize the election, which will ensure it starts at the date you last selected.
