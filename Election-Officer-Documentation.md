@@ -6,17 +6,19 @@ You win as an elections officer if you're able to get more people to vote, so tr
 
 # (1) Create an election in https://sfucsss.org/elections
 
-TODO: add more information about this when the election subsystem is completed. The way it should work is that you'll create an election by setting start & end times, and which positions are being elected. Then, you'll keep an eye on which people are signing up for the election and you'll moderate the contents of their speeches.
+~~TODO: add more information about this when the election subsystem is completed. The way it should work is that you'll create an election by setting start & end times, and which positions are being elected. Then, you'll keep an eye on which people are signing up for the election and you'll moderate the contents of their speeches.~~
+
+For now, send your speeches to the sysadmin & provide a timeline for when you want them to be made public, and they'll be uploaded to `https://new.sfucsss.org/elections/<your-election-slug>/speeches` for people to view.
 
 # (2) Create an election in https://www1.simplyvoting.com/manage/
 
 ## (2a) get access
 
-You'll have to ask an executive of the csss to request an elector account for you (your computing id) with access to the "Computing Science Student Society" user group. This may take anywhere from a day to a week. 
+~~You'll have to ask an executive of the csss to request an elector account for you (your computing id) with access to the "Computing Science Student Society" user group. This may take anywhere from a day to a week.~~
 
-The executive should do the following at least 2 weeks before the election's voting period:
-- Log in to the `csss@sfu.ca` service account
-- Send the following email to helpdesk@cs.sfu.ca, which directs it to FAS IT 
+~~The executive should do the following at least 2 weeks before the election's voting period:~~
+- ~~Log in to the `csss@sfu.ca` service account~~
+- ~~Send the following email to helpdesk@cs.sfu.ca, which directs it to FAS IT~~
 ```
 Hi FAS IT,
 
@@ -25,7 +27,9 @@ This is <Name> an Executive of the CSSS.
 I'd like to request the creation of a user account for Simplyvoting, as an Elections Officer for our society's next general election. The user should be for <Election Officer's Name> (<Election Officer's Computing ID>@sfu.ca). Please add these accounts to the "Computing Science Student Society" user group.
 ```
 
-Afterwards, you can log in to simply voting at https://www1.simplyvoting.com/manage/.
+~~Afterwards, you can log in to simply voting at https://www1.simplyvoting.com/manage/.~~
+
+For the time being, you'll need to get one of Sysadmin, Pres, VP, or Treasurer to login to simplyvoting on your behalf, in order to configure the election. I would recommend meeting with one of them in person, but discord or zoom would work as well.
 
 ## (2b) create the election
 
@@ -33,9 +37,7 @@ You press the "create new election" button.
 
 ## (2c) add electors
 
-In order to allow only members of the CSSS to vote in this election, you must import a list of valid electors. This can be done by asking a member of the executive of the CSSS to login to SFU Groups and get a list of members in the following groups & their computing id: CMPTMAJ, CMPTHON, CMPTMIN, Students in CMPT classes in the current semester, and honorary members of the CSSS (only members who are currently students are allowed to vote). Next, you'll need to write a small python script to convert this info into a csv file which can be uploaded by simply voting as per [their documentation](https://help.simplyvoting.com/docs/en/managing-electors).
-
-TODO: add detailed instructions on how to do this & add the script to the csss website so that it's easy to do.
+In order to allow only members of the CSSS to vote in this election, you must import a list of valid electors. This can be done by asking a member of the executive of the CSSS to login to SFU Groups and get a list of members from `csss-honorary` and `csss-members` in the following groups & their computing id (only members who are currently students are allowed to vote). Next, you'll need to use the python script below to convert this info into a csv file which can be uploaded by simply voting as per [their documentation](https://help.simplyvoting.com/docs/en/managing-electors).
 
 Once you have the `.csv` file with all the elector information, Press the "Import Electors" button. This will bring you to a page with two columns: `Computing_ID` and `SFU_Email`. For the dropdown under `Computing_ID`, select "Elector ID". For the dropdown under `SFU_Email`, select "Email Address". Press Import, then wait 1-3 minutes.
 
