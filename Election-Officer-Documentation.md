@@ -80,6 +80,10 @@ You'll have to make sure you proof view your election & double check everything 
 
 Be creative! Make it interesting to people in computing science! Make it... controversial? Maybe not too controversial please.
 
+## How does voting work?
+
+Students who have been enrolled into the election will go to https://sfu.simplyvoting.com/, login using sfu authentication, then it will say they are registered in a ballot. They can then make their choices.
+
 # (4) Announce election results
 
 You'll probably want to announce the results at BGN first, then online second. It's fun to announce results in person!
