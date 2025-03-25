@@ -66,7 +66,7 @@ The details are mostly self-explanatory here, EXCEPT, you add options by clickin
 
 Email blasts seem like a convenient way to get electors to vote~! Seems pretty self explanatory, just make sure you get all your dates right.
 
-I would probably recommend sending emails directly through official sfu maillists (or sfu groups), as simplyvoting doesn't have an sfu domain and may seem like a scam.
+I would probably recommend sending emails directly through official sfu maillists (or sfu groups), as simplyvoting doesn't have an sfu domain and may seem like a scam. Emails to 4000+ students may take several minutes to process, so maybe start your election 5-10 minutes earlier than expected!
 
 ### sending emails
 
