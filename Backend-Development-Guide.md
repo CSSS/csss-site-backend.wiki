@@ -31,6 +31,19 @@ You'll be prompted with `This will reset the postgresql+asyncpg:///test database
 
 By typing `y` and hitting enter, the database will be reset and updated with the new schema you've created, including all your test data. 
 
+```bash
+This will reset the postgresql+asyncpg://localhost:5444/test database, are you okay with this? (y/N): y
+Resetting DB...
+successful connection test to postgresql+asyncpg://localhost:5444/test
+found tables to delete: ['officer_info', 'alembic_version', 'site_user', 'user_session', 'officer_term']
+deleted tables successfully
+new tables: ['alembic_version', 'site_user', 'user_session', 'election_nominee', 'nominee_application', 'election', 'officer_term', 'officer_info']
+login the 3 users, putting them in the site users table
+add officer info
+loading new sysadmin '<REDACTED>'
+Done!
+```
+
 ### 3.2 - database migration with alembic
 
 However, while resetting the entire database is fine for local testing purposes, it won't work for a running service with a dynamically growing database. In order to deploy your changes you'll have to write an [alembic](https://alembic.sqlalchemy.org/en/latest/tutorial.html) database migration. This will include instructions on how to update the database schema and what to do with data that may already exist. For example, if you're adding a new non-nullable column to a table, you'll need to define a way to compute the entry or a default value.
