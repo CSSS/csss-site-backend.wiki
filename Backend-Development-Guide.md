@@ -12,7 +12,7 @@ An important consideration when making any endpoint is who should be allowed to 
 
 ## 3 - testing
 
-If you function stores data in the database, then testing is a bit more tricky. Regardless of the method, there's one main rule of thumb when testing: MANUALLY RUN EVERY ENDPOINT. Because this is python, your chances of making a mistake without the compiler catching it for you is very high, so it pays off 1000000% to make a point of running every endpoint at least once.
+If you function stores data in the database, then testing is a bit more tricky. Regardless of the method, there's one main rule of thumb when testing: MANUALLY RUN EVERY ENDPOINT. Because this is python, your chances of making a mistake without the compiler catching it for you is very high, so it pays off 1000000% to make a point of running every endpoint at least once. Missing an `await`, for example, will be quite common.
 
 ### 3.1 - test database
 
